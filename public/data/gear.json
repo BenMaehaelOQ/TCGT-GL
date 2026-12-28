@@ -1,0 +1,65 @@
+{
+  "version": 4,
+  "gear": [
+    {
+      "id": "rune_tablet",
+      "name": "Rune Tablet",
+      "slot": "head",
+      "bonusText": "Unlocks Arcane+Fire fusion",
+      "unlocks": ["arcane_ignition"],
+      "modelUrl": "/models/abilities/fire_core_orb.glb"
+    },
+    {
+      "id": "tide_circlet",
+      "name": "Tide Circlet",
+      "slot": "head",
+      "bonusText": "Ritual radius +8%",
+      "mods": { "ritualRadiusMult": 1.08 }
+    },
+    {
+      "id": "lingering_chalice",
+      "name": "Lingering Chalice",
+      "slot": "torso",
+      "bonusText": "Water pool duration +40%",
+      "mods": { "poolDurationMult": 1.4 },
+      "modelUrl": "/models/abilities/water_shrine_basin.glb"
+    },
+    {
+      "id": "storm_loom",
+      "name": "Storm Loom",
+      "slot": "torso",
+      "bonusText": "Tornado radius +25%",
+      "mods": { "tornadoRadiusMult": 1.25 },
+      "modelUrl": "/models/abilities/lightning_totem.glb"
+    },
+    {
+      "id": "leeward_sash",
+      "name": "Leeward Sash",
+      "slot": "pants",
+      "bonusText": "Tornado radius +10%",
+      "mods": { "tornadoRadiusMult": 1.1 }
+    },
+    {
+      "id": "depth_wraps",
+      "name": "Depth Wraps",
+      "slot": "pants",
+      "bonusText": "Water pool duration +15%",
+      "mods": { "poolDurationMult": 1.15 }
+    },
+    {
+      "id": "anchor_boots",
+      "name": "Anchor Boots",
+      "slot": "shoes",
+      "bonusText": "Ritual radius +15%",
+      "mods": { "ritualRadiusMult": 1.15 },
+      "modelUrl": "/models/abilities/water_basin_ring.glb"
+    },
+    {
+      "id": "foam_treads",
+      "name": "Foam Treads",
+      "slot": "shoes",
+      "bonusText": "Ritual radius +6%",
+      "mods": { "ritualRadiusMult": 1.06 }
+    }
+  ]
+}

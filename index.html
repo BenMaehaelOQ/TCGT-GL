@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <title>Card Summoner</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Crimson+Text:ital,wght@0,400;1,400;1,600&family=DM+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="game-canvas" tabindex="0"></canvas>
+      <div id="enter-overlay">
+        <div class="enter-card">
+          <h1>Card Summoner</h1>
+          <p id="enter-phase">Table select</p>
+          <p class="enter-cta">Gathering the table…</p>
+          <p id="boot-progress" class="boot-progress">0%</p>
+        </div>
+      </div>
+      <div id="hud">
+        <div id="status">Loading…</div>
+        <div id="hints">
+          <span>Hold <kbd>Q</kbd>/<kbd>E</kbd> cast · hold <kbd>R</kbd> ward (loadout from char select)</span>
+          <span><kbd>1</kbd>–<kbd>3</kbd> ritual · <kbd>P</kbd> pause / rebinds · <kbd>F</kbd> melee / cancel</span>
+          <span><kbd>X</kbd> crouch / fast-fall · <kbd>Shift</kbd> dodge · double-tap WASD dodge</span>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

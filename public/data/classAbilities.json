@@ -1,0 +1,132 @@
+{
+  "version": 5,
+  "maxHp": 100,
+  "channelDefaults": { "maxSeconds": 2 },
+  "classes": {
+    "water": {
+      "id": "water",
+      "name": "Water Mage",
+      "ability": "Water Pool",
+      "cost": 3,
+      "cooldown": 6,
+      "hotkey": "4",
+      "color": 2288668,
+      "spell": {
+        "type": "zone",
+        "cast": "channel",
+        "system": "water_pool",
+        "element": "water",
+        "propUrl": "/models/abilities/water_basin_ring.glb",
+        "radius": 3.5,
+        "duration": 8,
+        "channelMaxSeconds": 2,
+        "manaRestoreMin": 0.2,
+        "manaRestoreMax": 0.5
+      }
+    },
+    "fire": {
+      "id": "fire",
+      "name": "Fire Mage",
+      "ability": "Fireball",
+      "cost": 2.5,
+      "cooldown": 1.5,
+      "hotkey": "5",
+      "color": 16737762,
+      "spell": {
+        "type": "projectile",
+        "cast": "hold_charge",
+        "system": "fireball",
+        "element": "fire",
+        "chargeMaxSeconds": 2,
+        "patchRadius": 2.0,
+        "patchTtl": 4
+      }
+    },
+    "electric": {
+      "id": "electric",
+      "name": "Electric Mage",
+      "ability": "Raincloud",
+      "cost": 3,
+      "cooldown": 5,
+      "hotkey": "6",
+      "color": 15654340,
+      "spell": {
+        "type": "raincloud",
+        "cast": "channel",
+        "system": "raincloud",
+        "element": "electric",
+        "channelMaxSeconds": 2,
+        "cloudLifetimeMin": 4,
+        "cloudLifetimeMax": 6,
+        "strikeIntervalMin": 0.55,
+        "strikeIntervalMax": 0.7,
+        "trackSpeed": 7,
+        "directHp": 5,
+        "stunDuration": 0.7,
+        "strikeRadius": 2
+      }
+    },
+    "air": {
+      "id": "air",
+      "name": "Air Mage",
+      "ability": "Tornado",
+      "cost": 3.5,
+      "cooldown": 7,
+      "hotkey": "7",
+      "color": 11184861,
+      "spell": {
+        "type": "zone",
+        "cast": "channel",
+        "system": "tornado",
+        "element": "air",
+        "propUrl": "/models/abilities/tornado_totem.glb",
+        "radius": 2.5,
+        "duration": 6,
+        "channelMaxSeconds": 2,
+        "pullStrength": 1.2,
+        "chipManaDrainPerSec": 0.15,
+        "flingStrength": 6
+      }
+    },
+    "death": {
+      "id": "death",
+      "name": "Death Mage",
+      "ability": "Gravestone",
+      "cost": 4,
+      "cooldown": 10,
+      "hotkey": "8",
+      "color": 6712695,
+      "spell": {
+        "type": "grave",
+        "cast": "channel",
+        "system": "grave",
+        "element": "death",
+        "propUrl": "/models/abilities/gravestone.glb",
+        "channelMaxSeconds": 2,
+        "zoneRadius": 2.8,
+        "zoneDuration": 4,
+        "riseDelay": 2.5
+      }
+    },
+    "void": {
+      "id": "void",
+      "name": "Void Mage",
+      "ability": "Void Portal",
+      "cost": 4,
+      "cooldown": 9,
+      "hotkey": "9",
+      "color": 7823580,
+      "spell": {
+        "type": "void_portal",
+        "cast": "instant",
+        "system": "void_portal",
+        "element": "void",
+        "duration": 2.5,
+        "portalGap": 4.5,
+        "portalRadius": 1.15,
+        "trackSpeed": 9,
+        "seedFallSpeed": 1.75
+      }
+    }
+  }
+}

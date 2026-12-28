@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "aliases": {
+    "risen": "zombie",
+    "undead": "zombie"
+  },
+  "models": {
+    "acolyte": {
+      "glb": "/models/fighters/acolyte/model.glb",
+      "animFiles": {
+        "idle": "/models/fighters/acolyte/anims/idle.glb?v=clean1",
+        "walk": "/models/fighters/acolyte/anims/walk.glb?v=clean1",
+        "runFast": "/models/fighters/acolyte/anims/runFast.glb?v=clean1",
+        "attack": "/models/fighters/acolyte/anims/attack.glb?v=clean1",
+        "spellCast": "/models/fighters/acolyte/anims/spellCast.glb?v=clean1",
+        "casualWalk": "/models/fighters/acolyte/anims/casualWalk.glb?v=clean1",
+        "crouchWalkBack": "/models/fighters/acolyte/anims/crouchWalkBack.glb?v=clean1",
+        "crouchWalkFwd": "/models/fighters/acolyte/anims/crouchWalkFwd.glb?v=clean1",
+        "diveLand": "/models/fighters/acolyte/anims/diveLand.glb?v=clean1",
+        "dive": "/models/fighters/acolyte/anims/diveLand.glb?v=clean1",
+        "fall": "/models/fighters/acolyte/anims/fall.glb?v=clean1",
+        "fastFall": "/models/fighters/acolyte/anims/fastFall.glb?v=clean1",
+        "jump": "/models/fighters/acolyte/anims/jump.glb?v=clean1",
+        "jumpOver": "/models/fighters/acolyte/anims/jumpOver.glb?v=clean1",
+        "rollDodge": "/models/fighters/acolyte/anims/rollDodge.glb?v=clean1",
+        "roll": "/models/fighters/acolyte/anims/rollDodge.glb?v=clean1",
+        "spell": "/models/fighters/acolyte/anims/spellCast.glb?v=clean1"
+      }
+    },
+    "imp": {
+      "glb": "/models/fighters/imp/model.glb",
+      "animFiles": {
+        "idle": "/models/fighters/imp/anims/idle.glb?v=clean1",
+        "walk": "/models/fighters/imp/anims/walk.glb?v=clean1",
+        "runFast": "/models/fighters/imp/anims/runFast.glb?v=clean1",
+        "attack": "/models/fighters/imp/anims/attack.glb?v=clean1",
+        "spellCast": "/models/fighters/imp/anims/spellCast.glb?v=clean1",
+        "casualWalk": "/models/fighters/imp/anims/casualWalk.glb?v=clean1",
+        "crouchWalkBack": "/models/fighters/imp/anims/crouchWalkBack.glb?v=clean1",
+        "crouchWalkFwd": "/models/fighters/imp/anims/crouchWalkFwd.glb?v=clean1",
+        "diveLand": "/models/fighters/imp/anims/diveLand.glb?v=clean1",
+        "dive": "/models/fighters/imp/anims/diveLand.glb?v=clean1",
+        "fall": "/models/fighters/imp/anims/fall.glb?v=clean1",
+        "fastFall": "/models/fighters/imp/anims/fastFall.glb?v=clean1",
+        "jump": "/models/fighters/imp/anims/jump.glb?v=clean1",
+        "jumpOver": "/models/fighters/imp/anims/jumpOver.glb?v=clean1",
+        "rollDodge": "/models/fighters/imp/anims/rollDodge.glb?v=clean1",
+        "roll": "/models/fighters/imp/anims/rollDodge.glb?v=clean1",
+        "spell": "/models/fighters/imp/anims/spellCast.glb?v=clean1"
+      }
+    },
+    "air_elemental": {
+      "glb": "/models/fighters/air_elemental/model.glb",
+      "animFiles": {
+        "idle": "/models/fighters/air_elemental/anims/idle.glb?v=clean1",
+        "walk": "/models/fighters/air_elemental/anims/walk.glb?v=clean1",
+        "runFast": "/models/fighters/air_elemental/anims/runFast.glb?v=clean1",
+        "attack": "/models/fighters/air_elemental/anims/attack.glb?v=clean1",
+        "spellCast": "/models/fighters/air_elemental/anims/spellCast.glb?v=clean1",
+        "casualWalk": "/models/fighters/air_elemental/anims/casualWalk.glb?v=clean1",
+        "crouchWalkBack": "/models/fighters/air_elemental/anims/crouchWalkBack.glb?v=clean1",
+        "crouchWalkFwd": "/models/fighters/air_elemental/anims/crouchWalkFwd.glb?v=clean1",
+        "diveLand": "/models/fighters/air_elemental/anims/diveLand.glb?v=clean1",
+        "dive": "/models/fighters/air_elemental/anims/diveLand.glb?v=clean1",
+        "fall": "/models/fighters/air_elemental/anims/fall.glb?v=clean1",
+        "fastFall": "/models/fighters/air_elemental/anims/fastFall.glb?v=clean1",
+        "jump": "/models/fighters/air_elemental/anims/jump.glb?v=clean1",
+        "jumpOver": "/models/fighters/air_elemental/anims/jumpOver.glb?v=clean1",
+        "rollDodge": "/models/fighters/air_elemental/anims/rollDodge.glb?v=clean1",
+        "roll": "/models/fighters/air_elemental/anims/rollDodge.glb?v=clean1",
+        "spell": "/models/fighters/air_elemental/anims/spellCast.glb?v=clean1"
+      }
+    },
+    "zombie": {
+      "glb": "/models/fighters/zombie/model.glb",
+      "animFiles": {
+        "idle": "/models/fighters/zombie/anims/idle.glb?v=clean1",
+        "walk": "/models/fighters/zombie/anims/walk.glb?v=clean1",
+        "attack": "/models/fighters/zombie/anims/attack.glb?v=clean1",
+        "arise": "/models/fighters/zombie/anims/arise.glb?v=clean1",
+        "dead": "/models/fighters/zombie/anims/dead.glb?v=clean1",
+        "scream": "/models/fighters/zombie/anims/scream.glb?v=clean1",
+        "electrocution": "/models/fighters/zombie/anims/electrocution.glb?v=clean1",
+        "jump": "/models/fighters/zombie/anims/jump.glb?v=clean1",
+        "run": "/models/fighters/zombie/anims/run.glb?v=clean1"
+      },
+      "rigTaskId": "019f5a7b-02c9-7ea6-983f-4fe5616d470f",
+      "fittedAnimsAt": "2026-07-13T08:00:49.937Z",
+      "shipSuite": {
+        "walk": 112,
+        "idle": 0,
+        "attack": 4,
+        "arise": 3,
+        "dead": 8,
+        "scream": 386,
+        "electrocution": 172,
+        "jump": 460,
+        "run": 119
+      }
+    }
+  }
+}

@@ -1,0 +1,48 @@
+# deps / build
+node_modules/
+dist/
+*.local
+
+# env
+.env
+.env.*
+!.env.example
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*~
+
+# logs / coverage
+*.log
+coverage/
+.vitest/
+
+# Meshy offline originals (huge; not served — models + anims are enough)
+meshy-fighters-latest-20260710/**/originals/
+meshy-fighters-latest-20260710/**/reference/
+scripts/.meshy-per-model/
+
+# local agent / session noise
+.claude/
+.grok/
+.venv-fal
+*.bak
+
+# graphify — keep graph artifacts; skip local cache/cost
+graphify-out/cost.json
+graphify-out/cache/
+
+# vault — keep hand notes; graph export is regenerable (4k+ files)
+vault/*
+!vault/README.md
+!vault/Agent-Shared/
+!vault/Agent-Shared/**
+!vault/Project/
+!vault/Project/**
+!vault/.obsidian/
+!vault/.obsidian/app.json
+vault/.obsidian/*
+!vault/.obsidian/app.json

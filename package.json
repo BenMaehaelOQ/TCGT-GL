@@ -1,0 +1,40 @@
+{
+  "name": "card-summoner",
+  "private": true,
+  "version": "0.41.1",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "dev:dungeon": "vite --open /dungeon.html",
+    "dev:hybrid": "vite --open /hybrid.html",
+    "dev:hy3": "vite --open /hybrid3.html",
+    "dev:hy4": "vite --open /hybrid4.html",
+    "dev:hy5": "vite --open /hybrid5.html",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "test": "vitest run --exclude src/world/shellFloorPads.test.ts --exclude src/world/shellFrames.test.ts --exclude src/world/shellPaths.test.ts",
+    "test:legacy": "vitest run src/world/mapGen src/world/shellFloorPads.test.ts src/world/shellFrames.test.ts src/world/shellPaths.test.ts",
+    "test:all": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "anims:strip": "node scripts/strip-originals-to-anims.mjs"
+  },
+  "dependencies": {
+    "@dimforge/rapier3d-compat": "^0.19.3",
+    "three": "^0.185.1"
+  },
+  "devDependencies": {
+    "@fal-ai/client": "^1.10.1",
+    "@gltf-transform/core": "^4.4.1",
+    "@gltf-transform/extensions": "^4.4.1",
+    "@gltf-transform/functions": "^4.4.1",
+    "@types/node": "^22.20.8",
+    "@types/three": "^0.185.0",
+    "draco3dgltf": "^1.5.7",
+    "typescript": "~5.8.3",
+    "vite": "^6.3.5",
+    "vitest": "^3.2.4"
+  },
+  "allowScripts": {
+    "esbuild@0.25.12": true
+  }
+}
