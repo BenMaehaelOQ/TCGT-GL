@@ -1,0 +1,24 @@
+{
+  "at": "2026-07-11T07:01:26.155Z",
+  "rigTaskId": "019f4b47-fb1c-7588-9f62-d9dec3e8794d",
+  "results": [
+    {
+      "key": "spellCast",
+      "actionId": 125,
+      "name": "Charged_Spell_Cast",
+      "taskId": "019f4ffb-9b46-7d37-83b1-2b3602ba6c8a",
+      "size": 8653672,
+      "credits": 3,
+      "animName": "pending"
+    },
+    {
+      "key": "spellCastAlt",
+      "actionId": 126,
+      "name": "Charged_Spell_Cast_1",
+      "taskId": "019f4ffb-d498-7e08-b301-793862b3cea8",
+      "size": 8674864,
+      "credits": 3,
+      "animName": "pending"
+    }
+  ]
+}

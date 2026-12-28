@@ -1,0 +1,22 @@
+{
+  "walk": {
+    "duration": 1.067,
+    "refSpeed": 2.6,
+    "animName": "Armature|walking_man|baselayer"
+  },
+  "run": {
+    "duration": 0.667,
+    "refSpeed": 7.5,
+    "animName": "Armature|running|baselayer"
+  },
+  "runFast": {
+    "duration": 0.5,
+    "refSpeed": 10.9,
+    "animName": "Armature|RunFast|baselayer"
+  },
+  "casualWalk": {
+    "duration": 4.233,
+    "refSpeed": 2.2,
+    "animName": "Armature|Casual_Walk|baselayer"
+  }
+}

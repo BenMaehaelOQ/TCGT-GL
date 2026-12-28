@@ -1,0 +1,116 @@
+{
+  "at": "2026-07-11T05:14:45.958Z",
+  "mode": "redownload-get",
+  "creditsThisRun": 0,
+  "downloaded": 62,
+  "kept": 0,
+  "skipped": 6,
+  "failed": 0,
+  "report": {
+    "dark_mage": {
+      "rigTaskId": "019f4b47-fb1c-7588-9f62-d9dec3e8794d",
+      "redownloaded": [
+        "idle",
+        "walk",
+        "run",
+        "runFast",
+        "casualWalk",
+        "attack",
+        "spellCast",
+        "jump",
+        "jumpOver",
+        "fall",
+        "diveLand",
+        "airDodge",
+        "fastFall",
+        "rollDodge",
+        "crouchWalkFwd",
+        "crouchWalkBack",
+        "crouchIdle"
+      ],
+      "kept": [],
+      "skippedNoId": [],
+      "failed": [],
+      "character": null
+    },
+    "mumu": {
+      "rigTaskId": "019f2c25-85a4-749d-a21c-3f97c113f222",
+      "redownloaded": [
+        "spellCast",
+        "jump",
+        "jumpOver",
+        "fall",
+        "diveLand",
+        "airDodge",
+        "fastFall",
+        "rollDodge",
+        "crouchWalkFwd",
+        "crouchWalkBack",
+        "crouchIdle"
+      ],
+      "kept": [],
+      "skippedNoId": [
+        "idle",
+        "walk",
+        "run",
+        "runFast",
+        "casualWalk",
+        "attack"
+      ],
+      "failed": [],
+      "character": null
+    },
+    "pepe": {
+      "rigTaskId": "019f4b66-e9f8-7be8-8cbe-f0db478c323b",
+      "redownloaded": [
+        "idle",
+        "walk",
+        "run",
+        "runFast",
+        "casualWalk",
+        "attack",
+        "spellCast",
+        "jump",
+        "jumpOver",
+        "fall",
+        "diveLand",
+        "airDodge",
+        "fastFall",
+        "rollDodge",
+        "crouchWalkFwd",
+        "crouchWalkBack",
+        "crouchIdle"
+      ],
+      "kept": [],
+      "skippedNoId": [],
+      "failed": [],
+      "character": null
+    },
+    "water_wizard": {
+      "rigTaskId": "019f4b4d-e518-752d-ba7e-b73154222786",
+      "redownloaded": [
+        "idle",
+        "walk",
+        "run",
+        "runFast",
+        "casualWalk",
+        "attack",
+        "spellCast",
+        "jump",
+        "jumpOver",
+        "fall",
+        "diveLand",
+        "airDodge",
+        "fastFall",
+        "rollDodge",
+        "crouchWalkFwd",
+        "crouchWalkBack",
+        "crouchIdle"
+      ],
+      "kept": [],
+      "skippedNoId": [],
+      "failed": [],
+      "character": null
+    }
+  }
+}

@@ -1,0 +1,10 @@
+# void waterfall
+seed 275339670
+
+game VFX texture for a vertical cylinder waterfall sheet,
+stylized fantasy multiplayer ability effect,
+flowing turquoise-cyan water falling downward with white foam streaks and bubbles,
+seamless tileable vertically for UV scroll, dense opaque water curtain,
+readable at distance, high contrast, console game style,
+NO characters, NO text, NO watermark, NO environment background,
+full-frame water texture filling the image, dark edges optional

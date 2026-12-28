@@ -1,0 +1,8 @@
+{
+  "slug": "pepe",
+  "rigTaskId": "019f4f7b-b328-7a3a-b1ff-607640f94583",
+  "heightMeters": 1.65,
+  "riggedAt": "2026-07-11T05:00:23.302Z",
+  "sourceModel": "re-rig from walk-withSkin original (better texture source)",
+  "note": "replaces gappy Character_output; all anims must use this rigTaskId"
+}

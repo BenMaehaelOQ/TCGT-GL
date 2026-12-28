@@ -1,0 +1,25 @@
+# Fire+Death smolder fal gens
+
+## smolder_ground
+seed 1638435648
+game VFX texture, stylized fantasy multiplayer ability effect,
+top-down circular smoldering cursed grave ground texture, charred black ash and cracked earth with glowing orange-red embers in the cracks, purple death miasma haze mixed with heat, scorched occult circle, opaque dense ground decal for a game ability, painterly, readable at distance, not wireframe, not flat color, not transparent center,
+isolated centered on pure black background, no characters, no environment,
+no UI, no text, no watermark, square frame, subject large and fills the frame,
+console game VFX style, high contrast, soft magical glow
+
+## smolder_ember_ring
+seed 655305669
+game VFX texture, stylized fantasy multiplayer ability effect,
+top-down circular ring of hot embers and violet curse sparks, fiery orange-red ember coals with purple arcane wisps, soft outer feather to black, game VFX ground ring overlay for smoldering death zone, high energy, dense opaque center ring,
+isolated centered on pure black background, no characters, no environment,
+no UI, no text, no watermark, square frame, subject large and fills the frame,
+console game VFX style, high contrast, soft magical glow
+
+## smolder_tombstone
+seed 1690802237
+game VFX texture, stylized fantasy multiplayer ability effect,
+upright rectangular gravestone face texture full-frame, weathered grey stone tombstone slab with deep black char scorch, glowing orange-red ember cracks and molten fissures across the surface, violet death-curse ember veins mixed with fire, hot orange rim light in the cracks, opaque readable stone material for 3D prop remapping, painterly console game style, high contrast,
+isolated centered on pure black background, no grass no ground no environment,
+no UI, no text, no letters, no numbers, no watermark, no RIP, no cross symbol text,
+square frame, subject large and fills most of the frame, soft magical heat glow

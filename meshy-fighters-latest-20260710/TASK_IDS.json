@@ -1,0 +1,387 @@
+{
+  "exportedAt": "2026-07-11T05:24:05.506786+00:00",
+  "fighters": {
+    "pepe": {
+      "rigTaskId": "019f4b66-e9f8-7be8-8cbe-f0db478c323b",
+      "clips": {
+        "idle": {
+          "animTaskId": "019f4f7c-3559-759d-8dc8-b4c510dd237d",
+          "actionId": 0,
+          "animName": "Armature|Idle|baselayer"
+        },
+        "walk": {
+          "animTaskId": "019f4f7c-7ad3-717a-a48f-fda5a08c8830",
+          "actionId": 1,
+          "animName": "Armature|Walking_Woman|baselayer"
+        },
+        "run": {
+          "animTaskId": "019f4f7c-bdf7-7182-ad05-776ddf8b796b",
+          "actionId": 16,
+          "animName": "Armature|RunFast|baselayer"
+        },
+        "runFast": {
+          "animTaskId": "019f4f7d-1b98-75c9-bbfe-2aa1d036747a",
+          "actionId": 16,
+          "animName": "Armature|RunFast|baselayer"
+        },
+        "casualWalk": {
+          "animTaskId": "019f4f7d-60ef-75d8-85fe-787c93ec8963",
+          "actionId": 30,
+          "animName": "Armature|Casual_Walk|baselayer"
+        },
+        "attack": {
+          "animTaskId": "019f4f7d-a678-75e7-b735-01cc3953c959",
+          "actionId": 4,
+          "animName": "Armature|Attack|baselayer"
+        },
+        "spellCast": {
+          "animTaskId": "019f4f7e-0335-7600-b293-ee1b8a77e1e2",
+          "actionId": 92,
+          "animName": "Armature|Double_Combo_Attack|baselayer"
+        },
+        "jump": {
+          "animTaskId": "019f4f7e-4885-75fe-a090-200421524c8e",
+          "actionId": 460,
+          "animName": "Armature|Jump_with_Arms_Open|baselayer"
+        },
+        "jumpOver": {
+          "animTaskId": "019f4f7e-8d85-75ff-a1d5-2c8e3dfb0b4a",
+          "actionId": 467,
+          "animName": "Armature|Jump_Over_Obstacle_2|baselayer"
+        },
+        "fall": {
+          "animTaskId": "019f4f7e-b562-760a-9962-075c18b2f96f",
+          "actionId": 503,
+          "animName": "Armature|Fall2|baselayer"
+        },
+        "diveLand": {
+          "animTaskId": "019f4f7e-fa62-7614-aed6-49e1976a6460",
+          "actionId": 508,
+          "animName": "Armature|Dive_Down_and_Land_2|baselayer"
+        },
+        "airDodge": {
+          "animTaskId": "019f4f7f-3f14-721e-b48a-af43c6f3cda5",
+          "actionId": 507,
+          "animName": "Armature|Dive_Down_and_Land_1|baselayer"
+        },
+        "fastFall": {
+          "animTaskId": "019f4f7f-6af6-7226-86cb-a823efe6f47e",
+          "actionId": 487,
+          "animName": "Armature|Climb_Attempt_and_Fall_3|baselayer"
+        },
+        "rollDodge": {
+          "animTaskId": "019f4f7f-b05d-7aef-98cd-46aef8a3cd2a",
+          "actionId": 158,
+          "animName": "Armature|Roll_Dodge|baselayer"
+        },
+        "crouchWalkFwd": {
+          "animTaskId": "019f4f7f-f35b-7246-a1b6-316eabf75695",
+          "actionId": 524,
+          "animName": "Armature|Cautious_Crouch_Walk_Forward|baselayer"
+        },
+        "crouchWalkBack": {
+          "animTaskId": "019f4f80-37f0-762d-9ec1-6a614f5db620",
+          "actionId": 523,
+          "animName": "Armature|Cautious_Crouch_Walk_Backward|baselayer"
+        },
+        "crouchIdle": {
+          "animTaskId": "019f4f80-6505-7267-8fb4-a89a0d2a597e",
+          "actionId": 522,
+          "animName": "Armature|Crouch_Walk_Right_with_Torch|baselayer"
+        }
+      },
+      "state": {
+        "slug": "pepe",
+        "rigTaskId": "019f4f7b-b328-7a3a-b1ff-607640f94583",
+        "heightMeters": 1.65,
+        "riggedAt": "2026-07-11T05:00:23.302Z",
+        "sourceModel": "re-rig from walk-withSkin original (better texture source)",
+        "note": "replaces gappy Character_output; all anims must use this rigTaskId"
+      }
+    },
+    "mumu": {
+      "rigTaskId": "019f2c25-85a4-749d-a21c-3f97c113f222",
+      "clips": {
+        "idle": {
+          "animTaskId": null,
+          "actionId": 0,
+          "animName": "Armature|Idle|baselayer"
+        },
+        "walk": {
+          "animTaskId": null,
+          "actionId": 1,
+          "animName": "Armature|walking_man|baselayer"
+        },
+        "run": {
+          "animTaskId": null,
+          "actionId": 2,
+          "animName": "Armature|running|baselayer"
+        },
+        "runFast": {
+          "animTaskId": null,
+          "actionId": 16,
+          "animName": "Armature|RunFast|baselayer"
+        },
+        "casualWalk": {
+          "animTaskId": null,
+          "actionId": 30,
+          "animName": "Armature|Casual_Walk|baselayer"
+        },
+        "attack": {
+          "animTaskId": null,
+          "actionId": 4,
+          "animName": "Armature|Double_Combo_Attack|baselayer"
+        },
+        "spellCast": {
+          "animTaskId": "019f4d67-b711-70a6-a25d-b5cda92f8f4f",
+          "actionId": 92,
+          "animName": "Armature|Double_Combo_Attack|baselayer"
+        },
+        "jump": {
+          "animTaskId": "019f4dcc-d6af-7c42-821e-ea84dec945fb",
+          "actionId": 460,
+          "animName": "Armature|Jump_with_Arms_Open|baselayer"
+        },
+        "jumpOver": {
+          "animTaskId": "019f4dcd-2768-777a-82f8-7e2f5f0e2f8a",
+          "actionId": 467,
+          "animName": "Armature|Jump_Over_Obstacle_2|baselayer"
+        },
+        "fall": {
+          "animTaskId": "019f4d6d-73a4-72f4-a204-ff6f39dcee2b",
+          "actionId": 503,
+          "animName": "Armature|Fall2|baselayer"
+        },
+        "diveLand": {
+          "animTaskId": "019f4dcd-5de7-7b1e-9652-170e0d500022",
+          "actionId": 508,
+          "animName": "Armature|Dive_Down_and_Land_2|baselayer"
+        },
+        "airDodge": {
+          "animTaskId": "019f4dcd-b00c-778b-98c2-e0c6d85a89ec",
+          "actionId": 507,
+          "animName": "Armature|Dive_Down_and_Land_1|baselayer"
+        },
+        "fastFall": {
+          "animTaskId": "019f4d68-0339-70c2-ae69-a24187d0b4bd",
+          "actionId": 487,
+          "animName": "Armature|Climb_Attempt_and_Fall_3|baselayer"
+        },
+        "rollDodge": {
+          "animTaskId": "019f4dcd-ff0a-7793-bfa4-bd605c9b6198",
+          "actionId": 158,
+          "animName": "Armature|Roll_Dodge|baselayer"
+        },
+        "crouchWalkFwd": {
+          "animTaskId": "019f4dce-4f05-7b5c-8f0f-3538279a7bf8",
+          "actionId": 524,
+          "animName": "Armature|Cautious_Crouch_Walk_Forward|baselayer"
+        },
+        "crouchWalkBack": {
+          "animTaskId": "019f4dce-9b81-77d1-907e-164381333832",
+          "actionId": 523,
+          "animName": "Armature|Cautious_Crouch_Walk_Backward|baselayer"
+        },
+        "crouchIdle": {
+          "animTaskId": "019f4d68-73a2-7d87-92c3-46e448f0965e",
+          "actionId": 522,
+          "animName": "Armature|Crouch_Walk_Right_with_Torch|baselayer"
+        }
+      }
+    },
+    "dark_mage": {
+      "rigTaskId": "019f4b47-fb1c-7588-9f62-d9dec3e8794d",
+      "clips": {
+        "idle": {
+          "animTaskId": "019f4dc1-0bc7-78f4-be8c-c21e150f0579",
+          "actionId": 0,
+          "animName": "Armature|Idle|baselayer"
+        },
+        "walk": {
+          "animTaskId": "019f4dc1-58ee-7478-a70b-8ec91f14aab6",
+          "actionId": 1,
+          "animName": "Armature|Walking_Woman|baselayer"
+        },
+        "run": {
+          "animTaskId": "019f4dc1-8c7b-77f0-a5d5-eae89200e089",
+          "actionId": 16,
+          "animName": "Armature|RunFast|baselayer"
+        },
+        "runFast": {
+          "animTaskId": "019f4dc1-f3c4-797c-a3a1-ab6d1c9f25af",
+          "actionId": 16,
+          "animName": "Armature|RunFast|baselayer"
+        },
+        "casualWalk": {
+          "animTaskId": "019f4dc2-3e20-799e-b710-6bc1bb944417",
+          "actionId": 30,
+          "animName": "Armature|Casual_Walk|baselayer"
+        },
+        "attack": {
+          "animTaskId": "019f4dc2-8788-74cb-b4e9-93f2a5b7b9d9",
+          "actionId": 4,
+          "animName": "Armature|Attack|baselayer"
+        },
+        "spellCast": {
+          "animTaskId": "019f4dc2-f090-74f7-93b7-ec7a350caa1c",
+          "actionId": 92,
+          "animName": "Armature|Double_Combo_Attack|baselayer"
+        },
+        "jump": {
+          "animTaskId": "019f4dc3-3de1-7873-a5e7-71b47b1fefa2",
+          "actionId": 460,
+          "animName": "Armature|Jump_with_Arms_Open|baselayer"
+        },
+        "jumpOver": {
+          "animTaskId": "019f4dc3-8eb5-7a44-93cf-a5e720542d15",
+          "actionId": 467,
+          "animName": "Armature|Jump_Over_Obstacle_2|baselayer"
+        },
+        "fall": {
+          "animTaskId": "019f4dc3-c055-7a52-a74a-d7d4ac4e9db5",
+          "actionId": 503,
+          "animName": "Armature|Fall2|baselayer"
+        },
+        "diveLand": {
+          "animTaskId": "019f4dc3-f309-7a41-bc1d-f7e179092377",
+          "actionId": 508,
+          "animName": "Armature|Dive_Down_and_Land_2|baselayer"
+        },
+        "airDodge": {
+          "animTaskId": "019f4dc4-3e78-7a59-b542-df7faa7358d3",
+          "actionId": 507,
+          "animName": "Armature|Dive_Down_and_Land_1|baselayer"
+        },
+        "fastFall": {
+          "animTaskId": "019f4dc4-72a0-7a6b-ad7e-a04254ba4d23",
+          "actionId": 487,
+          "animName": "Armature|Climb_Attempt_and_Fall_3|baselayer"
+        },
+        "rollDodge": {
+          "animTaskId": "019f4dc4-bf62-78dd-ac3d-eb1add629a2b",
+          "actionId": 158,
+          "animName": "Armature|Roll_Dodge|baselayer"
+        },
+        "crouchWalkFwd": {
+          "animTaskId": "019f4dc5-0b69-7a76-a2fa-c791e8e174f3",
+          "actionId": 524,
+          "animName": "Armature|Cautious_Crouch_Walk_Forward|baselayer"
+        },
+        "crouchWalkBack": {
+          "animTaskId": "019f4dc5-3f40-7901-b368-5f896c09d9d0",
+          "actionId": 523,
+          "animName": "Armature|Cautious_Crouch_Walk_Backward|baselayer"
+        },
+        "crouchIdle": {
+          "animTaskId": "019f4dc5-8d45-7a91-ba1e-952c75b1a95b",
+          "actionId": 522,
+          "animName": "Armature|Crouch_Walk_Right_with_Torch|baselayer"
+        }
+      },
+      "state": {
+        "slug": "dark_mage",
+        "rigTaskId": "019f4b47-fb1c-7588-9f62-d9dec3e8794d",
+        "heightMeters": 1.75,
+        "riggedAt": "2026-07-10T09:08:41.219Z",
+        "sourceModel": "/home/clawdyboombots/card-summon-game/public/models/fighters/dark_mage/model.glb"
+      }
+    },
+    "water_wizard": {
+      "rigTaskId": "019f4b4d-e518-752d-ba7e-b73154222786",
+      "clips": {
+        "idle": {
+          "animTaskId": "019f4dc5-d7d5-75de-99d3-430c46eba981",
+          "actionId": 0,
+          "animName": "Armature|Idle|baselayer"
+        },
+        "walk": {
+          "animTaskId": "019f4dc6-4014-7915-909a-21639a914b29",
+          "actionId": 1,
+          "animName": "Armature|Walking_Woman|baselayer"
+        },
+        "run": {
+          "animTaskId": "019f4dc6-a8e5-7ab1-aca9-204fb0ea416f",
+          "actionId": 16,
+          "animName": "Armature|RunFast|baselayer"
+        },
+        "runFast": {
+          "animTaskId": "019f4dc7-23a9-7b31-9d02-c656e9a2acb2",
+          "actionId": 16,
+          "animName": "Armature|RunFast|baselayer"
+        },
+        "casualWalk": {
+          "animTaskId": "019f4dc7-9caf-7667-a1ad-3dd12f432afe",
+          "actionId": 30,
+          "animName": "Armature|Casual_Walk|baselayer"
+        },
+        "attack": {
+          "animTaskId": "019f4dc8-01b5-7978-8f0b-c299d56b6956",
+          "actionId": 4,
+          "animName": "Armature|Attack|baselayer"
+        },
+        "spellCast": {
+          "animTaskId": "019f4dc8-773a-7684-a3fa-a9433381c26e",
+          "actionId": 92,
+          "animName": "Armature|Double_Combo_Attack|baselayer"
+        },
+        "jump": {
+          "animTaskId": "019f4dc8-ed51-7b3c-981b-dbf28e08b2f6",
+          "actionId": 460,
+          "animName": "Armature|Jump_with_Arms_Open|baselayer"
+        },
+        "jumpOver": {
+          "animTaskId": "019f4dc9-6963-7b92-bdc4-e8446c2fc7b3",
+          "actionId": 467,
+          "animName": "Armature|Jump_Over_Obstacle_2|baselayer"
+        },
+        "fall": {
+          "animTaskId": "019f4dc9-cfcc-7b9f-9f50-ccf25dcca1cc",
+          "actionId": 503,
+          "animName": "Armature|Fall2|baselayer"
+        },
+        "diveLand": {
+          "animTaskId": "019f4dca-2f68-76e0-a942-ad39778fdff5",
+          "actionId": 508,
+          "animName": "Armature|Dive_Down_and_Land_2|baselayer"
+        },
+        "airDodge": {
+          "animTaskId": "019f4dca-903a-7bc1-abe6-43a2a7e585cc",
+          "actionId": 507,
+          "animName": "Armature|Dive_Down_and_Land_1|baselayer"
+        },
+        "fastFall": {
+          "animTaskId": "019f4dca-eb98-7b95-9539-f9666c6c50c4",
+          "actionId": 487,
+          "animName": "Armature|Climb_Attempt_and_Fall_3|baselayer"
+        },
+        "rollDodge": {
+          "animTaskId": "019f4dcb-4cd4-772b-8330-367d00f65a7b",
+          "actionId": 158,
+          "animName": "Armature|Roll_Dodge|baselayer"
+        },
+        "crouchWalkFwd": {
+          "animTaskId": "019f4dcb-af7d-7a97-bc8f-9926858eac33",
+          "actionId": 524,
+          "animName": "Armature|Cautious_Crouch_Walk_Forward|baselayer"
+        },
+        "crouchWalkBack": {
+          "animTaskId": "019f4dcc-175f-7aae-b059-5408d30f3db2",
+          "actionId": 523,
+          "animName": "Armature|Cautious_Crouch_Walk_Backward|baselayer"
+        },
+        "crouchIdle": {
+          "animTaskId": "019f4dcc-77f9-7ad5-8cd0-fe78172c711e",
+          "actionId": 522,
+          "animName": "Armature|Crouch_Walk_Right_with_Torch|baselayer"
+        }
+      },
+      "state": {
+        "slug": "water_wizard",
+        "rigTaskId": "019f4b4d-e518-752d-ba7e-b73154222786",
+        "heightMeters": 1.65,
+        "riggedAt": "2026-07-10T09:15:13.489Z",
+        "sourceModel": "/home/clawdyboombots/card-summon-game/public/models/fighters/water_wizard/model_rig.glb"
+      }
+    }
+  }
+}

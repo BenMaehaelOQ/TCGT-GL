@@ -1,0 +1,244 @@
+{
+  "steam_puff": {
+    "url": "https://v3b.fal.media/files/b/0aa1e3da/1Qh87TI_1-JR9NpMy9KeO.png",
+    "seed": 917278608,
+    "path": "public/vfx/particles/steam_puff.png",
+    "prompt": "single soft white steam puff sprite for game particles,\ntranslucent wispy smoke cloud, soft feathered edges, no hard outline,\nisolated centered on pure black background, no ground, no water, no circle disc,\nno characters, game VFX particle texture, high contrast soft glow"
+  },
+  "bubble": {
+    "url": "https://v3b.fal.media/files/b/0aa1eaea/R0xRv7GPivy-vFgLZtH37.jpg",
+    "seed": 756650454,
+    "path": "public/vfx/particles/bubble.png",
+    "prompt": "game VFX particle sprite, stylized fantasy multiplayer ability effect,\nsingle translucent cyan water bubble sprite for game particles, soap-film bubble with bright teal rim highlight and soft interior refraction, playful cartoon-game energy not photoreal glass marble, clear sphere floating alone,\nsoft feathered edges, high contrast readable silhouette,\nisolated centered on pure black background, no ground plane, no environment,\nno UI, no text, no letters, no numbers, no watermark,\nsquare frame, subject large and fills most of the frame,\nconsole game VFX style, soft magical glow"
+  },
+  "heat_glow": {
+    "url": "https://v3b.fal.media/files/b/0aa1eaef/Td18B1WeKLcvX58A2tyhN.jpg",
+    "seed": 7350318,
+    "path": "public/vfx/particles/heat_glow.png",
+    "prompt": "game VFX particle light cookie texture,\nsoft circular orange-white radial gradient only,\nbright center fading smoothly to pure black edges like a soft spotlight falloff map,\nNO sun, NO corona, NO rays, NO spikes, NO ring outline, NO lens flare,\njust a smooth blurry glowing orange disc on pure black,\nfills 50 percent of square frame, high contrast, no text no watermark",
+    "note": "picked try1 soft orb (least starburst)"
+  },
+  "spark": {
+    "seed": 350523684,
+    "path": "public/vfx/particles/spark.png",
+    "prompt": "single electric spark sprite for game particles,\nbright white-yellow lightning fleck with soft blue glow,\nsoft feathered edges, isolated centered on pure black background,\nno ground, no characters, game VFX particle texture, high contrast"
+  },
+  "miasma": {
+    "seed": 442434997,
+    "path": "public/vfx/particles/miasma.png",
+    "prompt": "single sickly purple-green death fog puff sprite,\ntranslucent toxic smoke, soft edges, isolated on pure black,\nno ground, no characters, game VFX particle texture"
+  },
+  "void_swirl": {
+    "seed": 689096188,
+    "path": "public/vfx/particles/void_swirl.png",
+    "prompt": "single purple-magenta void energy swirl sprite,\nabstract dark portal energy, soft glow rim, pure black background,\nno characters, game VFX particle texture, centered"
+  },
+  "wind_ribbon": {
+    "seed": 872670035,
+    "path": "public/vfx/particles/wind_ribbon.png",
+    "prompt": "single pale cyan-white wind ribbon swirl sprite,\nwispy air motion, soft transparent edges, pure black background,\nno characters, game VFX particle texture"
+  },
+  "smoke_puff": {
+    "url": "https://v3b.fal.media/files/b/0aa1eaed/KacfrKGhE-K-iAW3JYF_s.jpg",
+    "seed": 1753666403,
+    "path": "public/vfx/particles/smoke_puff.png",
+    "prompt": "game VFX particle sprite, stylized fantasy multiplayer ability effect,\nsingle dense dark charcoal grey smoke puff sprite filling half the frame, cold fog-of-war smoke, slate grey and black, NOT beige NOT tan NOT brown dust, thick billowing soft edges, opaque center,\nsoft feathered edges, high contrast readable silhouette,\nisolated centered on pure black background, no ground plane, no environment,\nno UI, no text, no letters, no numbers, no watermark,\nsquare frame, subject large and fills most of the frame,\nconsole game VFX style, soft magical glow"
+  },
+  "ember": {
+    "url": "https://v3b.fal.media/files/b/0aa1eaf9/t4klbyLCZqkHlp-RTbXOx.jpg",
+    "seed": 1599137337,
+    "path": "public/vfx/particles/ember.png",
+    "prompt": "game VFX particle sprite, stylized fantasy multiplayer ability effect,\nsingle large glowing ember coal sprite filling 35 percent of the frame, bright yellow-orange hot core with red-orange halo, jagged hot rock fleck, punchy and readable, NOT a tiny flame emoji, NOT a full campfire, one ember only,\nsoft feathered edges, high contrast readable silhouette,\nisolated centered on pure black background, no ground plane, no environment,\nno UI, no text, no letters, no numbers, no watermark,\nsquare frame, subject large and fills most of the frame,\nconsole game VFX style, soft magical glow"
+  },
+  "curse_mote": {
+    "url": "https://v3b.fal.media/files/b/0aa1eaea/I2F15lI-dgFVEov0Gw2H5.jpg",
+    "seed": 1896956956,
+    "path": "public/vfx/particles/curse_mote.png",
+    "prompt": "game VFX particle sprite, stylized fantasy multiplayer ability effect,\nsingle violet death-curse energy mote sprite, abstract occult hex of pure light, interlocking geometric purple lines forming a glowing sigil shape, no alphabet letters, no numbers, no readable glyphs, no G or logos, arcane rune made of light only,\nsoft feathered edges, high contrast readable silhouette,\nisolated centered on pure black background, no ground plane, no environment,\nno UI, no text, no letters, no numbers, no watermark,\nsquare frame, subject large and fills most of the frame,\nconsole game VFX style, soft magical glow"
+  },
+  "crow": {
+    "url": "https://v3b.fal.media/files/b/0aa1eaf6/uaVWhS5YezOiI2F6_xt4w.jpg",
+    "seed": 1761898531,
+    "path": "public/vfx/particles/crow.png",
+    "prompt": "game VFX particle sprite, stylized fantasy multiplayer ability effect,\nsingle stylized black crow bird silhouette sprite for game particles, side profile crow with spread wings mid-flight, purple-black feathers, small violet underglow rim, sharp readable bird shape, not a realistic photo, fantasy multiplayer VFX bird icon, no flock, one bird only,\nsoft feathered edges, high contrast readable silhouette,\nisolated centered on pure black background, no ground plane, no environment,\nno UI, no text, no letters, no numbers, no watermark,\nsquare frame, subject large and fills most of the frame,\nconsole game VFX style, soft magical glow"
+  },
+  "crow_dive": {
+    "url": "https://v3b.fal.media/files/b/0aa1eaeb/vv3dUxWXaASjzOElFpQ-V.jpg",
+    "seed": 1426160625,
+    "path": "public/vfx/particles/crow_dive.png",
+    "prompt": "game VFX particle sprite, stylized fantasy multiplayer ability effect,\nsingle stylized black crow diving silhouette sprite, wings swept back, purple-black with soft violet edge glow, dynamic diagonal pose, one bird only, fantasy game VFX particle, not photoreal,\nsoft feathered edges, high contrast readable silhouette,\nisolated centered on pure black background, no ground plane, no environment,\nno UI, no text, no letters, no numbers, no watermark,\nsquare frame, subject large and fills most of the frame,\nconsole game VFX style, soft magical glow"
+  },
+  "crow_f0": {
+    "url": "https://v3b.fal.media/files/b/0aa1eba0/Na6IFupGAqtzsN2Igdadz.jpg",
+    "seed": 203788107,
+    "path": "public/vfx/particles/crow_f0.png",
+    "prompt": "game VFX particle sprite, stylized fantasy multiplayer ability effect,\nsingle stylized black crow bird sprite for game particles, side profile facing left, SOLID filled body not hollow outline, purple-violet neon edge glow rim, dark purple-black solid interior body (not pure empty black hole), fantasy multiplayer VFX bird, one bird only, not photoreal, sharp readable silhouette, wings fully raised high above body, upstroke peak, soaring,\nsoft feathered edges, high contrast readable silhouette,\nisolated centered on pure black background, no ground plane, no environment,\nno UI, no text, no letters, no numbers, no watermark,\nsquare frame, subject large and fills most of the frame,\nconsole game VFX style, soft magical glow",
+    "raw": "public/vfx/particles/crow_f0_raw.jpg"
+  },
+  "crow_f1": {
+    "url": "https://v3b.fal.media/files/b/0aa1eba0/JfbhNx6JoeQWTrAhlAuiP.jpg",
+    "seed": 1226160657,
+    "path": "public/vfx/particles/crow_f1.png",
+    "prompt": "game VFX particle sprite, stylized fantasy multiplayer ability effect,\nsingle stylized black crow bird sprite for game particles, side profile facing left, SOLID filled body not hollow outline, purple-violet neon edge glow rim, dark purple-black solid interior body (not pure empty black hole), fantasy multiplayer VFX bird, one bird only, not photoreal, sharp readable silhouette, wings raised about 60 degrees above horizontal, still lifting,\nsoft feathered edges, high contrast readable silhouette,\nisolated centered on pure black background, no ground plane, no environment,\nno UI, no text, no letters, no numbers, no watermark,\nsquare frame, subject large and fills most of the frame,\nconsole game VFX style, soft magical glow",
+    "raw": "public/vfx/particles/crow_f1_raw.jpg"
+  },
+  "crow_f2": {
+    "url": "https://v3b.fal.media/files/b/0aa1eba1/UQONgE7g7AyMJw45IUdvS.jpg",
+    "seed": 11320872,
+    "path": "public/vfx/particles/crow_f2.png",
+    "prompt": "game VFX particle sprite, stylized fantasy multiplayer ability effect,\nsingle stylized black crow bird sprite for game particles, side profile facing left, SOLID filled body not hollow outline, purple-violet neon edge glow rim, dark purple-black solid interior body (not pure empty black hole), fantasy multiplayer VFX bird, one bird only, not photoreal, sharp readable silhouette, wings almost horizontal slightly up, mid glide,\nsoft feathered edges, high contrast readable silhouette,\nisolated centered on pure black background, no ground plane, no environment,\nno UI, no text, no letters, no numbers, no watermark,\nsquare frame, subject large and fills most of the frame,\nconsole game VFX style, soft magical glow",
+    "raw": "public/vfx/particles/crow_f2_raw.jpg"
+  },
+  "crow_f3": {
+    "url": "https://v3b.fal.media/files/b/0aa1eba2/v3F1YSRySk9dUj-ve5EXq.jpg",
+    "seed": 1989812640,
+    "path": "public/vfx/particles/crow_f3.png",
+    "prompt": "game VFX particle sprite, stylized fantasy multiplayer ability effect,\nsingle stylized black crow bird sprite for game particles, side profile facing left, SOLID filled body not hollow outline, purple-violet neon edge glow rim, dark purple-black solid interior body (not pure empty black hole), fantasy multiplayer VFX bird, one bird only, not photoreal, sharp readable silhouette, wings fully horizontal extended, flat flight silhouette,\nsoft feathered edges, high contrast readable silhouette,\nisolated centered on pure black background, no ground plane, no environment,\nno UI, no text, no letters, no numbers, no watermark,\nsquare frame, subject large and fills most of the frame,\nconsole game VFX style, soft magical glow",
+    "raw": "public/vfx/particles/crow_f3_raw.jpg"
+  },
+  "crow_f4": {
+    "url": "https://v3b.fal.media/files/b/0aa1ebae/eCxp4s_Vjy8_eH7Y9xEUp.jpg",
+    "seed": 129612819,
+    "path": "public/vfx/particles/crow_f4.png",
+    "prompt": "game VFX particle sprite, stylized fantasy multiplayer ability effect,\nsingle stylized black crow bird sprite for game particles, side profile facing left, SOLID filled body not hollow outline, purple-violet neon edge glow rim, dark purple-black solid interior body (not pure empty black hole), fantasy multiplayer VFX bird, one bird only, not photoreal, sharp readable silhouette, wings angled about 40 degrees down, early downstroke,\nsoft feathered edges, high contrast readable silhouette,\nisolated centered on pure black background, no ground plane, no environment,\nno UI, no text, no letters, no numbers, no watermark,\nsquare frame, subject large and fills most of the frame,\nconsole game VFX style, soft magical glow",
+    "raw": "public/vfx/particles/crow_f4_raw.jpg"
+  },
+  "crow_f5": {
+    "url": "https://v3b.fal.media/files/b/0aa1eba3/rTkAk7hkkanBOHLbvjo6S.jpg",
+    "seed": 767109053,
+    "path": "public/vfx/particles/crow_f5.png",
+    "prompt": "game VFX particle sprite, stylized fantasy multiplayer ability effect,\nsingle stylized black crow bird sprite for game particles, side profile facing left, SOLID filled body not hollow outline, purple-violet neon edge glow rim, dark purple-black solid interior body (not pure empty black hole), fantasy multiplayer VFX bird, one bird only, not photoreal, sharp readable silhouette, wings swept low downstroke, tips below body,\nsoft feathered edges, high contrast readable silhouette,\nisolated centered on pure black background, no ground plane, no environment,\nno UI, no text, no letters, no numbers, no watermark,\nsquare frame, subject large and fills most of the frame,\nconsole game VFX style, soft magical glow",
+    "raw": "public/vfx/particles/crow_f5_raw.jpg"
+  },
+  "crow_f6": {
+    "url": "https://v3b.fal.media/files/b/0aa1eba3/isiR3ukd-wrFNcuT5t5Eu.jpg",
+    "seed": 1570390929,
+    "path": "public/vfx/particles/crow_f6.png",
+    "prompt": "game VFX particle sprite, stylized fantasy multiplayer ability effect,\nsingle stylized black crow bird sprite for game particles, side profile facing left, SOLID filled body not hollow outline, purple-violet neon edge glow rim, dark purple-black solid interior body (not pure empty black hole), fantasy multiplayer VFX bird, one bird only, not photoreal, sharp readable silhouette, wings starting to fold up from bottom of stroke, recovering upward,\nsoft feathered edges, high contrast readable silhouette,\nisolated centered on pure black background, no ground plane, no environment,\nno UI, no text, no letters, no numbers, no watermark,\nsquare frame, subject large and fills most of the frame,\nconsole game VFX style, soft magical glow",
+    "raw": "public/vfx/particles/crow_f6_raw.jpg"
+  },
+  "crow_loop": {
+    "frames": [
+      "public/vfx/particles/crow_00.png",
+      "public/vfx/particles/crow_01.png",
+      "public/vfx/particles/crow_02.png",
+      "public/vfx/particles/crow_03.png",
+      "public/vfx/particles/crow_04.png",
+      "public/vfx/particles/crow_05.png",
+      "public/vfx/particles/crow_06.png"
+    ],
+    "fps": 12,
+    "gif": "public/vfx/particles/crow_flap.gif"
+  },
+  "bog_surface": {
+    "url": "https://v3b.fal.media/files/b/0aa1ecdd/-PjvXbUIi-UhYh3rpVdP1.jpg",
+    "seed": 1384226473,
+    "path": "public/vfx/cross/bog/bog_surface.png",
+    "prompt": "game VFX texture, stylized fantasy multiplayer ability effect,\ntop-down circular swamp bog water surface texture, murky olive and dark green stagnant water with scum, lily-pad-like rot patches, bubbling muck, subtle purple death miasma haze at the edges, wet muddy bank ring, seamless-ish radial disc, readable at distance, not a wireframe, not a flat color fill, painterly game material albedo for a ground decal,\nisolated centered on pure black background, no characters, no environment,\nno UI, no text, no watermark, square frame, subject large and fills the frame,\nconsole game VFX style, high contrast, soft magical glow",
+    "raw": "public/vfx/cross/bog/bog_surface_raw.jpg"
+  },
+  "bog_scum": {
+    "url": "https://v3b.fal.media/files/b/0aa1ece9/a2IIOqEVcetwfBuyEHSBL.jpg",
+    "seed": 664852790,
+    "path": "public/vfx/cross/bog/bog_scum.png",
+    "prompt": "game VFX texture, stylized fantasy multiplayer ability effect,\ntop-down soft swamp scum and algae film texture, translucent green-brown sludge with bubble clusters and oily sheen, circular soft edge fading to pure black, game particle/surface overlay for bog water, high detail center, feathered rim,\nisolated centered on pure black background, no characters, no environment,\nno UI, no text, no watermark, square frame, subject large and fills the frame,\nconsole game VFX style, high contrast, soft magical glow",
+    "raw": "public/vfx/cross/bog/bog_scum_raw.jpg"
+  },
+  "void_waterfall": {
+    "url": "https://v3b.fal.media/files/b/0aa1ed00/EFilXjMNYq2fGI1qPjejT.jpg",
+    "seed": 275339670,
+    "path": "public/vfx/cross/void_waterfall/waterfall.png",
+    "prompt": "game VFX texture for a vertical cylinder waterfall sheet,\nstylized fantasy multiplayer ability effect,\nflowing turquoise-cyan water falling downward with white foam streaks and bubbles,\nseamless tileable vertically for UV scroll, dense opaque water curtain,\nreadable at distance, high contrast, console game style,\nNO characters, NO text, NO watermark, NO environment background,\nfull-frame water texture filling the image, dark edges optional"
+  },
+  "smolder_ground": {
+    "url": "https://v3b.fal.media/files/b/0aa1ed3d/tiLSM-Vqp1RcLpkBvo1SW.jpg",
+    "seed": 1638435648,
+    "path": "public/vfx/cross/smolder/smolder_ground.png",
+    "prompt": "game VFX texture, stylized fantasy multiplayer ability effect,\ntop-down circular smoldering cursed grave ground texture, charred black ash and cracked earth with glowing orange-red embers in the cracks, purple death miasma haze mixed with heat, scorched occult circle, opaque dense ground decal for a game ability, painterly, readable at distance, not wireframe, not flat color, not transparent center,\nisolated centered on pure black background, no characters, no environment,\nno UI, no text, no watermark, square frame, subject large and fills the frame,\nconsole game VFX style, high contrast, soft magical glow",
+    "raw": "public/vfx/cross/smolder/smolder_ground_raw.jpg"
+  },
+  "smolder_ember_ring": {
+    "url": "https://v3b.fal.media/files/b/0aa1ed32/9ILbvbS-p03HX8e-ZqBli.jpg",
+    "seed": 655305669,
+    "path": "public/vfx/cross/smolder/smolder_ember_ring.png",
+    "prompt": "game VFX texture, stylized fantasy multiplayer ability effect,\ntop-down circular ring of hot embers and violet curse sparks, fiery orange-red ember coals with purple arcane wisps, soft outer feather to black, game VFX ground ring overlay for smoldering death zone, high energy, dense opaque center ring,\nisolated centered on pure black background, no characters, no environment,\nno UI, no text, no watermark, square frame, subject large and fills the frame,\nconsole game VFX style, high contrast, soft magical glow",
+    "raw": "public/vfx/cross/smolder/smolder_ember_ring_raw.jpg"
+  },
+  "accretion_spark": {
+    "url": "https://v3b.fal.media/files/b/0aa1f4b5/oHtthJvhCCmZwi_Dy_1yh.jpg",
+    "seed": 1169422162,
+    "path": "public/vfx/particles/accretion_spark.png",
+    "prompt": "game VFX particle sprite, stylized fantasy multiplayer ability effect,\nsingle hot accretion fleck for black hole game particles, tiny bright orange-white ember streak with violet magenta edge, like a grain of light falling into a singularity, one fleck only,\nsoft feathered edges, high contrast readable silhouette,\nisolated centered on pure black background, no ground plane, no environment,\nno UI, no text, no letters, no numbers, no watermark,\nsquare frame, subject large and fills most of the frame,\nconsole game VFX style, soft magical glow",
+    "raw": "public/vfx/particles/accretion_spark_raw.jpg"
+  },
+  "black_hole_disc": {
+    "url": "https://v3b.fal.media/files/b/0aa1f4c1/8p-DDfhk3zleliCpZbgvw.jpg",
+    "seed": 596140036,
+    "path": "public/vfx/cross/black_hole/black_hole_disc.png",
+    "prompt": "game VFX sprite, stylized fantasy multiplayer ability effect,\ntop-down black hole accretion disc for game VFX ground plate, circular swirling disk of orange gold and deep violet plasma around a pure black singularity center, bright photon ring, radial shear motion frozen mid-spin, soft outer feather to pure black, dense readable circular decal, not a flat solid fill, no stars background, no galaxy photo, fantasy multiplayer ability ground effect,\nmotion implied frozen mid-action,\nisolated on pure black background, no characters unless part of the effect,\nno environment, no UI, no text, no watermark,\ncentered composition, square frame, subject large and readable,\nsoft magical glow, clean silhouette, console game VFX style,\nhigh contrast",
+    "raw": "public/vfx/cross/black_hole/black_hole_disc_raw.jpg"
+  },
+  "black_hole_ring": {
+    "url": "https://v3b.fal.media/files/b/0aa1f4b5/0ZQX8nYPJu8Hfff500ICi.jpg",
+    "seed": 711791839,
+    "path": "public/vfx/cross/black_hole/black_hole_ring.png",
+    "prompt": "game VFX sprite, stylized fantasy multiplayer ability effect,\ncircular photon ring / event horizon ring for game VFX overlay, thin bright orange-gold and white glowing annulus with violet outer glow around empty black center, perfect circle ring only, soft feather edges, high contrast readable, not a filled disc, no stars, no text, fantasy console game energy ring,\nmotion implied frozen mid-action,\nisolated on pure black background, no characters unless part of the effect,\nno environment, no UI, no text, no watermark,\ncentered composition, square frame, subject large and readable,\nsoft magical glow, clean silhouette, console game VFX style,\nhigh contrast",
+    "raw": "public/vfx/cross/black_hole/black_hole_ring_raw.jpg"
+  },
+  "black_hole_lens": {
+    "url": "https://v3b.fal.media/files/b/0aa1f4b5/-dhxYWzxUmiHA6KuLZ1p6.jpg",
+    "seed": 1918137770,
+    "path": "public/vfx/cross/black_hole/black_hole_lens.png",
+    "prompt": "game VFX sprite, stylized fantasy multiplayer ability effect,\ngravitational lensing distortion card for game VFX, warped circular halo of bent light around a pure black void core, violet and amber light arcs bending around empty center, soft luminous lens, vertical-friendly composition, high contrast silhouette, no planet, no stars field photo, fantasy multiplayer ability effect,\nmotion implied frozen mid-action,\nisolated on pure black background, no characters unless part of the effect,\nno environment, no UI, no text, no watermark,\ncentered composition, square frame, subject large and readable,\nsoft magical glow, clean silhouette, console game VFX style,\nhigh contrast",
+    "raw": "public/vfx/cross/black_hole/black_hole_lens_raw.jpg"
+  },
+  "black_hole_cosmos": {
+    "url": "https://v3b.fal.media/files/b/0aa1f932/PP7SXsSiQKYbM5H1Tw3AC.jpg",
+    "seed": 50640134,
+    "path": "public/vfx/cross/black_hole/black_hole_cosmos.png",
+    "prompt": "game VFX sprite, stylized fantasy multiplayer ability effect,\ntop-down swirling cosmos accretion spiral for black hole game VFX, bright milky-way like star ribbons and nebula arms spiraling into a pure black center, cyan violet gold star streaks, dense readable spiral arms, high contrast on pure black, motion freeze of whirling galaxy disk, soft outer feather, no text, no planet photo, fantasy multiplayer ability effect, luminous and punchy not dim,\nmotion implied frozen mid-action,\nisolated on pure black background, no characters unless part of the effect,\nno environment, no UI, no text, no watermark,\ncentered composition, square frame, subject large and readable,\nsoft magical glow, clean silhouette, console game VFX style,\nhigh contrast",
+    "raw": "public/vfx/cross/black_hole/black_hole_cosmos_raw.jpg"
+  },
+  "star_mote": {
+    "url": "https://v3b.fal.media/files/b/0aa1f927/SQYTy8ZbHFiJsFSLr79sf.jpg",
+    "seed": 1949461950,
+    "path": "public/vfx/particles/star_mote.png",
+    "prompt": "game VFX particle sprite, stylized fantasy multiplayer ability effect,\nsingle bright star sparkle mote for game particles, tiny white-cyan diamond of light with soft four-point glow, one star only, high contrast on pure black,\nsoft feathered edges, high contrast readable silhouette,\nisolated centered on pure black background, no ground plane, no environment,\nno UI, no text, no letters, no numbers, no watermark,\nsquare frame, subject large and fills most of the frame,\nconsole game VFX style, soft magical glow",
+    "raw": "public/vfx/particles/star_mote_raw.jpg"
+  },
+  "flame_f0": {
+    "url": "https://v3b.fal.media/files/b/0aa20dc3/8FqMQ2fdvZQTN2bQNOaxQ.jpg",
+    "seed": 23622540,
+    "path": "public/vfx/particles/flame_f0.png",
+    "prompt": "game VFX particle sprite, stylized fantasy multiplayer ability effect,\nsingle vertical soft flame tongue sprite for game particles, frame 1 of 4, low squat orange fire tongue just rising, bright yellow-white core at base, soft translucent orange-red edges feathering to pure black, NO rock, NO coal, NO campfire log, NO torch handle, flame only, tall vertical energy tongue filling most of the frame height, stylized fantasy game VFX not photoreal,\nsoft feathered edges, high contrast readable silhouette,\nisolated centered on pure black background, no ground plane, no environment,\nno UI, no text, no letters, no numbers, no watermark,\nsquare frame, subject large and fills most of the frame,\nconsole game VFX style, soft magical glow",
+    "raw": "public/vfx/particles/flame_f0_raw.jpg"
+  },
+  "flame_f1": {
+    "url": "https://v3b.fal.media/files/b/0aa20dc3/P5ix5XsPVXuUfozTaNe4P.jpg",
+    "seed": 1013810681,
+    "path": "public/vfx/particles/flame_f1.png",
+    "prompt": "game VFX particle sprite, stylized fantasy multiplayer ability effect,\nsingle vertical soft flame tongue sprite for game particles, frame 2 of 4, medium rising orange fire tongue mid-height, bright yellow core climbing, soft translucent orange-red wispy edges feathering to pure black, NO rock, NO coal, NO campfire, flame only, tall vertical energy tongue, fantasy game VFX not photoreal,\nsoft feathered edges, high contrast readable silhouette,\nisolated centered on pure black background, no ground plane, no environment,\nno UI, no text, no letters, no numbers, no watermark,\nsquare frame, subject large and fills most of the frame,\nconsole game VFX style, soft magical glow",
+    "raw": "public/vfx/particles/flame_f1_raw.jpg"
+  },
+  "flame_f2": {
+    "url": "https://v3b.fal.media/files/b/0aa20dc3/2bzW5WJT4Q7KQGFb7WMBw.jpg",
+    "seed": 1644982512,
+    "path": "public/vfx/particles/flame_f2.png",
+    "prompt": "game VFX particle sprite, stylized fantasy multiplayer ability effect,\nsingle vertical soft flame tongue sprite for game particles, frame 3 of 4, tall peak orange fire tongue near full height, white-hot core tip, dancing soft edges, translucent orange glow feathering to pure black, NO rock, NO coal, NO campfire, flame only, tall vertical energy tongue filling frame height, fantasy game VFX,\nsoft feathered edges, high contrast readable silhouette,\nisolated centered on pure black background, no ground plane, no environment,\nno UI, no text, no letters, no numbers, no watermark,\nsquare frame, subject large and fills most of the frame,\nconsole game VFX style, soft magical glow",
+    "raw": "public/vfx/particles/flame_f2_raw.jpg"
+  },
+  "flame_f3": {
+    "url": "https://v3b.fal.media/files/b/0aa20dc3/rOZr9pVjtdphSS_g19AZS.jpg",
+    "seed": 316428668,
+    "path": "public/vfx/particles/flame_f3.png",
+    "prompt": "game VFX particle sprite, stylized fantasy multiplayer ability effect,\nsingle vertical soft flame tongue sprite for game particles, frame 4 of 4, wispy breaking fire tongue tip, flame starting to separate and dissolve, soft orange-yellow ribbons and heat wisps, feathered to pure black, NO rock, NO coal, NO campfire, flame only, vertical energy, fantasy game VFX particle, readable silhouette,\nsoft feathered edges, high contrast readable silhouette,\nisolated centered on pure black background, no ground plane, no environment,\nno UI, no text, no letters, no numbers, no watermark,\nsquare frame, subject large and fills most of the frame,\nconsole game VFX style, soft magical glow",
+    "raw": "public/vfx/particles/flame_f3_raw.jpg"
+  },
+  "ash_static": {
+    "url": "https://v3b.fal.media/files/b/0aa20e72/OrPJi9hrneHX4XzRvQ_OX.jpg",
+    "seed": 408515312,
+    "path": "public/vfx/particles/ash_static.png",
+    "prompt": "game VFX material texture, seamless tileable ash and cinder surface,\ncool grey and charcoal ash grains, soft white ash flecks, subtle dark soot,\ndry powdery burned residue, no fire, no orange glow, no flames,\nhigh detail albedo for 3D game mesh, flat lighting, no perspective,\nsquare seamless texture, no UI no text no watermark",
+    "raw": "public/vfx/particles/ash_static_raw.jpg"
+  }
+}

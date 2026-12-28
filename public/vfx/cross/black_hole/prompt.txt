@@ -1,0 +1,44 @@
+# black_hole_disc — fal-ai/flux/schnell seed 596140036
+
+game VFX sprite, stylized fantasy multiplayer ability effect,
+top-down black hole accretion disc for game VFX ground plate, circular swirling disk of orange gold and deep violet plasma around a pure black singularity center, bright photon ring, radial shear motion frozen mid-spin, soft outer feather to pure black, dense readable circular decal, not a flat solid fill, no stars background, no galaxy photo, fantasy multiplayer ability ground effect,
+motion implied frozen mid-action,
+isolated on pure black background, no characters unless part of the effect,
+no environment, no UI, no text, no watermark,
+centered composition, square frame, subject large and readable,
+soft magical glow, clean silhouette, console game VFX style,
+high contrast
+
+# black_hole_ring — fal-ai/flux/schnell seed 711791839
+
+game VFX sprite, stylized fantasy multiplayer ability effect,
+circular photon ring / event horizon ring for game VFX overlay, thin bright orange-gold and white glowing annulus with violet outer glow around empty black center, perfect circle ring only, soft feather edges, high contrast readable, not a filled disc, no stars, no text, fantasy console game energy ring,
+motion implied frozen mid-action,
+isolated on pure black background, no characters unless part of the effect,
+no environment, no UI, no text, no watermark,
+centered composition, square frame, subject large and readable,
+soft magical glow, clean silhouette, console game VFX style,
+high contrast
+
+# black_hole_lens — fal-ai/flux/schnell seed 1918137770
+
+game VFX sprite, stylized fantasy multiplayer ability effect,
+gravitational lensing distortion card for game VFX, warped circular halo of bent light around a pure black void core, violet and amber light arcs bending around empty center, soft luminous lens, vertical-friendly composition, high contrast silhouette, no planet, no stars field photo, fantasy multiplayer ability effect,
+motion implied frozen mid-action,
+isolated on pure black background, no characters unless part of the effect,
+no environment, no UI, no text, no watermark,
+centered composition, square frame, subject large and readable,
+soft magical glow, clean silhouette, console game VFX style,
+high contrast
+
+# black_hole_cosmos — fal-ai/flux/schnell seed 50640134
+
+game VFX sprite, stylized fantasy multiplayer ability effect,
+top-down swirling cosmos accretion spiral for black hole game VFX, bright milky-way like star ribbons and nebula arms spiraling into a pure black center, cyan violet gold star streaks, dense readable spiral arms, high contrast on pure black, motion freeze of whirling galaxy disk, soft outer feather, no text, no planet photo, fantasy multiplayer ability effect, luminous and punchy not dim,
+motion implied frozen mid-action,
+isolated on pure black background, no characters unless part of the effect,
+no environment, no UI, no text, no watermark,
+centered composition, square frame, subject large and readable,
+soft magical glow, clean silhouette, console game VFX style,
+high contrast
+
