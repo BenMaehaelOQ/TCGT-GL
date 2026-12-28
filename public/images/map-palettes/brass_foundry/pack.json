@@ -1,0 +1,33 @@
+{
+  "id": "brass_foundry",
+  "label": "Brass Foundry",
+  "version": 1,
+  "surfaceBias": "arid",
+  "skybox": "sky_equirect.png",
+  "chunks": [
+    { "id": "ground_a", "file": "ground_a", "role": "ground", "uvScale": 0.08 },
+    { "id": "ground_b", "file": "ground_b", "role": "ground", "uvScale": 0.14 },
+    { "id": "ground_c", "file": "ground_c", "role": "ground", "uvScale": 0.22 },
+    { "id": "ground_d", "file": "ground_d", "role": "ground", "uvScale": 0.11 },
+    { "id": "grit_a", "file": "grit_a", "role": "grit", "uvScale": 0.12 },
+    { "id": "grit_b", "file": "grit_b", "role": "grit", "uvScale": 0.19 },
+    { "id": "grit_c", "file": "grit_c", "role": "grit", "uvScale": 0.27 },
+    { "id": "stone_a", "file": "stone_a", "role": "stone", "uvScale": 0.1 },
+    { "id": "stone_b", "file": "stone_b", "role": "stone", "uvScale": 0.16 },
+    { "id": "stone_c", "file": "stone_c", "role": "stone", "uvScale": 0.24 },
+    { "id": "wet_a", "file": "wet_a", "role": "wet", "uvScale": 0.07 },
+    { "id": "wet_b", "file": "wet_b", "role": "wet", "uvScale": 0.13 },
+    { "id": "wall_a", "file": "wall_a", "role": "wall", "uvScale": 0.15 },
+    { "id": "wall_b", "file": "wall_b", "role": "wall", "uvScale": 0.22 },
+    { "id": "wall_c", "file": "wall_c", "role": "wall", "uvScale": 0.3 },
+    { "id": "cliff_a", "file": "cliff_a", "role": "cliff", "uvScale": 0.18 },
+    { "id": "cliff_b", "file": "cliff_b", "role": "cliff", "uvScale": 0.26 },
+    { "id": "decal_stain", "file": "decal_stain", "role": "decal", "uvScale": 0.2 },
+    { "id": "decal_crack", "file": "decal_crack", "role": "decal", "uvScale": 0.25 },
+    { "id": "decal_mark", "file": "decal_mark", "role": "decal", "uvScale": 0.18 },
+    { "id": "blend_ground_grit", "file": "blend_ground_grit", "role": "blend", "uvScale": 0.11 },
+    { "id": "blend_grit_stone", "file": "blend_grit_stone", "role": "blend", "uvScale": 0.13 },
+    { "id": "blend_ground_wet", "file": "blend_ground_wet", "role": "blend", "uvScale": 0.1 },
+    { "id": "blend_stone_organic", "file": "blend_stone_organic", "role": "blend", "uvScale": 0.12 }
+  ]
+}
