@@ -1,0 +1,24 @@
+{
+  "at": "2026-07-11T06:59:43.875Z",
+  "rigTaskId": "019f4b66-e9f8-7be8-8cbe-f0db478c323b",
+  "results": [
+    {
+      "key": "spellCast",
+      "actionId": 125,
+      "name": "Charged_Spell_Cast",
+      "taskId": "019f4ff9-20d0-7d8c-a1e2-0f2e00c3301a",
+      "origPath": "meshy-fighters-latest-20260710/pepe/originals/spellCast.glb",
+      "size": 5543556,
+      "credits": 3
+    },
+    {
+      "key": "spellCastAlt",
+      "actionId": 126,
+      "name": "Charged_Spell_Cast_1",
+      "taskId": "019f4ff9-545c-7cbb-bac0-0df6bbcc1d13",
+      "origPath": "meshy-fighters-latest-20260710/pepe/originals/spellCastAlt.glb",
+      "size": 5563208,
+      "credits": 3
+    }
+  ]
+}

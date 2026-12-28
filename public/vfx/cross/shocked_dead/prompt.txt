@@ -1,0 +1,36 @@
+# shocked_dead fal gens
+
+## shock_arc
+seed 848588225
+game VFX particle sprite, stylized fantasy multiplayer ability effect,
+single electric death-curse arc spark for game particles, bright yellow-white lightning bolt core with violet purple necrotic edge glow, jagged forked energy fleck, soft feathered edges, high contrast readable silhouette,
+isolated centered on pure black background, no ground plane, no environment,
+no UI, no text, no letters, no numbers, no watermark,
+square frame, subject large and fills most of the frame,
+console game VFX style, soft magical glow
+
+## shock_aura
+seed 1931100453
+game VFX sprite, stylized fantasy multiplayer ability effect,
+circular halo of purple death lightning and yellow electric arcs around empty center, occult hex ring of crackling violet and gold energy, soft outer feather to black, game VFX aura overlay for a cursed shocked undead unit, dense readable ring not a filled disc,
+isolated on pure black background, no characters, no environment,
+no UI, no text, no watermark, square frame, subject large and fills the frame,
+console game VFX style, high contrast, soft magical glow, motion implied frozen mid-action
+
+# shocked_dead extras
+
+## shock_gravestone
+seed 1420449923
+game VFX texture, stylized fantasy multiplayer ability effect,
+upright rectangular gravestone face texture full-frame, dark purple-black stone slab with crackling yellow-white electric veins and violet death-curse arcs across the surface, lightning-scarred occult tombstone, glowing electric fissures, high contrast readable for 3D prop remapping, painterly console game style,
+isolated centered on pure black background, no grass no ground no environment,
+no UI, no text, no letters, no numbers, no watermark, no RIP, no cross symbol text,
+square frame, subject large and fills most of the frame, soft electric glow
+
+## shock_field
+seed 1993417919
+game VFX texture, stylized fantasy multiplayer ability effect,
+top-down circular field of purple death lightning and yellow electric arcs on dark ground, radial crackling energy ring for an AoE stun zone, soft outer feather to black, dense readable electric circle decal, not a flat solid fill, game ability ground plate,
+isolated centered on pure black background, no characters, no environment,
+no UI, no text, no watermark, square frame, subject large and fills the frame,
+console game VFX style, high contrast, soft magical glow

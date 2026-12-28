@@ -1,0 +1,12 @@
+{
+  "run": {
+    "duration": 5.533,
+    "refSpeed": 7.5,
+    "animName": "Armature|Slow_Orc_Walk|baselayer"
+  },
+  "walk": {
+    "duration": 4.133,
+    "refSpeed": 2.6,
+    "animName": "Armature|Monster_Walk|baselayer"
+  }
+}

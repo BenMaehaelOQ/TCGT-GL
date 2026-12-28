@@ -1,0 +1,22 @@
+{
+  "casualWalk": {
+    "duration": 4.233,
+    "refSpeed": 2.2,
+    "animName": "Armature|Casual_Walk|baselayer"
+  },
+  "run": {
+    "duration": 4.033,
+    "refSpeed": 7.5,
+    "animName": "Armature|Alert|baselayer"
+  },
+  "runFast": {
+    "duration": 0.5,
+    "refSpeed": 10.9,
+    "animName": "Armature|RunFast|baselayer"
+  },
+  "walk": {
+    "duration": 1,
+    "refSpeed": 2.6,
+    "animName": "Armature|Walking_Woman|baselayer"
+  }
+}

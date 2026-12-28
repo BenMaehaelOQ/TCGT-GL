@@ -1,0 +1,150 @@
+{
+  "id": "coral_shoal",
+  "chunks": [
+    {
+      "id": "ground_a",
+      "file": "chunks/ground_a.png",
+      "role": "ground",
+      "uvScale": 0.08
+    },
+    {
+      "id": "ground_b",
+      "file": "chunks/ground_b.png",
+      "role": "ground",
+      "uvScale": 0.14
+    },
+    {
+      "id": "ground_c",
+      "file": "chunks/ground_c.png",
+      "role": "ground",
+      "uvScale": 0.22
+    },
+    {
+      "id": "ground_d",
+      "file": "chunks/ground_d.png",
+      "role": "ground",
+      "uvScale": 0.11
+    },
+    {
+      "id": "grit_a",
+      "file": "chunks/grit_a.png",
+      "role": "grit",
+      "uvScale": 0.12
+    },
+    {
+      "id": "grit_b",
+      "file": "chunks/grit_b.png",
+      "role": "grit",
+      "uvScale": 0.19
+    },
+    {
+      "id": "grit_c",
+      "file": "chunks/grit_c.png",
+      "role": "grit",
+      "uvScale": 0.27
+    },
+    {
+      "id": "stone_a",
+      "file": "chunks/stone_a.png",
+      "role": "stone",
+      "uvScale": 0.1
+    },
+    {
+      "id": "stone_b",
+      "file": "chunks/stone_b.png",
+      "role": "stone",
+      "uvScale": 0.16
+    },
+    {
+      "id": "stone_c",
+      "file": "chunks/stone_c.png",
+      "role": "stone",
+      "uvScale": 0.24
+    },
+    {
+      "id": "wet_a",
+      "file": "chunks/wet_a.png",
+      "role": "wet",
+      "uvScale": 0.07
+    },
+    {
+      "id": "wet_b",
+      "file": "chunks/wet_b.png",
+      "role": "wet",
+      "uvScale": 0.13
+    },
+    {
+      "id": "wall_a",
+      "file": "chunks/wall_a.png",
+      "role": "wall",
+      "uvScale": 0.15
+    },
+    {
+      "id": "wall_b",
+      "file": "chunks/wall_b.png",
+      "role": "wall",
+      "uvScale": 0.22
+    },
+    {
+      "id": "wall_c",
+      "file": "chunks/wall_c.png",
+      "role": "wall",
+      "uvScale": 0.3
+    },
+    {
+      "id": "cliff_a",
+      "file": "chunks/cliff_a.png",
+      "role": "cliff",
+      "uvScale": 0.18
+    },
+    {
+      "id": "cliff_b",
+      "file": "chunks/cliff_b.png",
+      "role": "cliff",
+      "uvScale": 0.26
+    },
+    {
+      "id": "decal_stain",
+      "file": "chunks/decal_stain.png",
+      "role": "decal",
+      "uvScale": 0.2
+    },
+    {
+      "id": "decal_crack",
+      "file": "chunks/decal_crack.png",
+      "role": "decal",
+      "uvScale": 0.25
+    },
+    {
+      "id": "decal_mark",
+      "file": "chunks/decal_mark.png",
+      "role": "decal",
+      "uvScale": 0.18
+    },
+    {
+      "id": "blend_ground_grit",
+      "file": "chunks/blend_ground_grit.png",
+      "role": "blend",
+      "uvScale": 0.11
+    },
+    {
+      "id": "blend_grit_stone",
+      "file": "chunks/blend_grit_stone.png",
+      "role": "blend",
+      "uvScale": 0.13
+    },
+    {
+      "id": "blend_ground_wet",
+      "file": "chunks/blend_ground_wet.png",
+      "role": "blend",
+      "uvScale": 0.1
+    },
+    {
+      "id": "blend_stone_organic",
+      "file": "chunks/blend_stone_organic.png",
+      "role": "blend",
+      "uvScale": 0.12
+    }
+  ],
+  "sky": "sky_equirect.png"
+}

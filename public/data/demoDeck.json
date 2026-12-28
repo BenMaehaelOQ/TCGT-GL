@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "note": "Reference only — runtime loads full cardData.json (292 catalog) then filters by DEMO_ROSTER in deck.ts for the playable hand. water_wizard is a playable fighter, not a card. Model attach: set _modelSlug on the card + add to DEMO_ROSTER + summonModels.json.",
+  "cards": [
+    {
+      "id": "acolyte",
+      "name": "Acolyte",
+      "slug": "acolyte",
+      "cost": 2,
+      "hp": 5,
+      "attack": 3,
+      "defense": 3,
+      "type": "Creature — Lightsworn",
+      "imageUrl": "/images/card-images/arts/acolyte.png",
+      "flavor": "Devotion made flesh."
+    },
+    {
+      "id": "imp",
+      "name": "Imp",
+      "slug": "imp",
+      "cost": 2,
+      "hp": 5,
+      "attack": 3,
+      "defense": 3,
+      "type": "Creature — Pyropex",
+      "imageUrl": "/images/card-images/arts/imp.png",
+      "flavor": "Small, mean, and already on fire."
+    },
+    {
+      "id": "air_elemental",
+      "name": "Air Elemental",
+      "slug": "air_elemental",
+      "cost": 2,
+      "hp": 5,
+      "attack": 3,
+      "defense": 3,
+      "type": "Creature — Windwhisper",
+      "imageUrl": "/images/card-images/arts/air_elemental.png",
+      "flavor": "Wind with a grudge."
+    },
+    {
+      "id": "zombie",
+      "name": "Zombie",
+      "slug": "zombie",
+      "cost": 1,
+      "hp": 3,
+      "attack": 1,
+      "defense": 1,
+      "type": "Creature — Zombie",
+      "imageUrl": "/images/card-images/arts/zombie.png",
+      "flavor": "The grave calls, and you answer with a gnashing maw."
+    }
+  ]
+}

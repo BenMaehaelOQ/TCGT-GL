@@ -1,0 +1,80 @@
+{
+  "slug": "dark_mage",
+  "rigTaskId": "019f5aaa-02c4-78bb-8685-e8606d96a9fa",
+  "heightMeters": 1.75,
+  "riggedAt": "2026-07-13T08:49:25.506Z",
+  "sourceModel": "/home/clawdyboombots/Projects/Card-Summoner/public/models/fighters/dark_mage/model.glb",
+  "clips": {
+    "idle": {
+      "actionId": 0,
+      "animTaskId": "019f5aaa-b84f-748c-a871-f56f1c289acb"
+    },
+    "walk": {
+      "actionId": 1,
+      "animTaskId": "019f5aaa-f0b5-74a0-b331-f953d3ed6328"
+    },
+    "run": {
+      "actionId": 16,
+      "animTaskId": "019f5aab-60d0-7d6e-838a-a863f51ce9ef",
+      "source": "mapped-from-runFast",
+      "mappedAt": "2026-07-13T09:28:31.734Z"
+    },
+    "runFast": {
+      "actionId": 16,
+      "animTaskId": "019f5aab-60d0-7d6e-838a-a863f51ce9ef"
+    },
+    "casualWalk": {
+      "actionId": 30,
+      "animTaskId": "019f5aab-98b4-7909-9f8b-beec3166632c"
+    },
+    "attack": {
+      "actionId": 4,
+      "animTaskId": "019f5aab-d0f6-74d2-8e37-6d58e7bb6e4a"
+    },
+    "spellCast": {
+      "actionId": 92,
+      "animTaskId": "019f5aac-2059-792f-b229-e1bf27ea1b2a"
+    },
+    "jump": {
+      "actionId": 460,
+      "animTaskId": "019f5aac-5880-7934-988a-f8e079792e89"
+    },
+    "jumpOver": {
+      "actionId": 467,
+      "animTaskId": "019f5aac-913a-7dbd-86a0-5aed6cdea72a"
+    },
+    "fall": {
+      "actionId": 503,
+      "animTaskId": "019f5aac-b0a3-7f8d-96a6-d2625c0737dd"
+    },
+    "diveLand": {
+      "actionId": 508,
+      "animTaskId": "019f5aac-cf20-794b-88d9-08bfae015881"
+    },
+    "airDodge": {
+      "actionId": 507,
+      "animTaskId": "019f5aac-ed6a-7519-b22b-f13a56d5023c"
+    },
+    "fastFall": {
+      "actionId": 487,
+      "animTaskId": "019f5aad-0d1f-7f9c-a65b-3f53923b404c"
+    },
+    "rollDodge": {
+      "actionId": 158,
+      "animTaskId": "019f5aad-4578-7959-85f5-c30e18cdaa0d"
+    },
+    "crouchWalkFwd": {
+      "actionId": 524,
+      "animTaskId": "019f5aad-7d9e-7fac-be92-f0c88857bba0"
+    },
+    "crouchWalkBack": {
+      "actionId": 523,
+      "animTaskId": "019f5aad-9d1a-7faf-a26a-e6faefdbd361"
+    },
+    "crouchIdle": {
+      "actionId": 522,
+      "animTaskId": "019f5aad-bcbe-7964-a82c-d00da64cf38a"
+    }
+  },
+  "shipSuiteAt": "2026-07-13T08:52:51.315Z"
+}

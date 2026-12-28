@@ -1,0 +1,17 @@
+# bog surface fal gens
+
+## bog_surface
+seed 1384226473
+game VFX texture, stylized fantasy multiplayer ability effect,
+top-down circular swamp bog water surface texture, murky olive and dark green stagnant water with scum, lily-pad-like rot patches, bubbling muck, subtle purple death miasma haze at the edges, wet muddy bank ring, seamless-ish radial disc, readable at distance, not a wireframe, not a flat color fill, painterly game material albedo for a ground decal,
+isolated centered on pure black background, no characters, no environment,
+no UI, no text, no watermark, square frame, subject large and fills the frame,
+console game VFX style, high contrast, soft magical glow
+
+## bog_scum
+seed 664852790
+game VFX texture, stylized fantasy multiplayer ability effect,
+top-down soft swamp scum and algae film texture, translucent green-brown sludge with bubble clusters and oily sheen, circular soft edge fading to pure black, game particle/surface overlay for bog water, high detail center, feathered rim,
+isolated centered on pure black background, no characters, no environment,
+no UI, no text, no watermark, square frame, subject large and fills the frame,
+console game VFX style, high contrast, soft magical glow

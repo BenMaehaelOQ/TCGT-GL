@@ -1,0 +1,44 @@
+{
+  "tree_pine": {
+    "taskId": "019f619f-111a-7bef-9dbb-6ee514b42a78",
+    "out": "public/models/flora/tree_pine.glb",
+    "kind": "flora",
+    "done": true,
+    "bytes": 1264516
+  },
+  "tree_oak": {
+    "taskId": "019f619f-17ac-771b-b30c-379a6ba4406d",
+    "out": "public/models/flora/tree_oak.glb",
+    "kind": "flora",
+    "done": true,
+    "bytes": 1960800
+  },
+  "rock_cluster": {
+    "taskId": "019f619f-1e6d-7bf2-9ea3-55fa9acb4ea4",
+    "out": "public/models/structures/rock_cluster.glb",
+    "kind": "structure",
+    "done": true,
+    "bytes": 264092
+  },
+  "ruin_pillar": {
+    "taskId": "019f619f-2595-77b3-a183-e1e702bf73cd",
+    "out": "public/models/structures/ruin_pillar.glb",
+    "kind": "structure",
+    "done": true,
+    "bytes": 468324
+  },
+  "shrine_small": {
+    "taskId": "019f619f-2bb0-771f-8ecf-e8ded466dca3",
+    "out": "public/models/structures/shrine_small.glb",
+    "kind": "structure",
+    "done": true,
+    "bytes": 700920
+  },
+  "crate_stack": {
+    "taskId": "019f619f-3275-7bf6-9d58-a7e2902d3271",
+    "out": "public/models/structures/crate_stack.glb",
+    "kind": "structure",
+    "done": true,
+    "bytes": 320104
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "note": "Authoritative list lives in src/world/structureCatalog.ts for bundling. This JSON is documentation / future async load.",
+  "entries": [
+    {
+      "id": "shrine_small",
+      "glb": "/models/structures/shrine_small.glb",
+      "tags": ["landmark", "ritual"]
+    },
+    {
+      "id": "ruin_block",
+      "glb": "/models/structures/ruin_block.glb",
+      "tags": ["ruin"]
+    },
+    {
+      "id": "crate_stack",
+      "glb": "/models/structures/crate_stack.glb",
+      "tags": ["clutter"]
+    },
+    {
+      "id": "market_stall",
+      "glb": "/models/structures/market_stall.glb",
+      "tags": ["clutter", "landmark"]
+    }
+  ]
+}
